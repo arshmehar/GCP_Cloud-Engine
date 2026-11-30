@@ -61,7 +61,7 @@ sudo chown <username> /mlops-disk
 
 **Step 6: Copy the files over** (run this from your own laptop).
 ```bash
-scp -i ~/.ssh/id_rsa -r GCP_ComputeEngine <username>@<EXTERNAL_IP>:/mlops-disk/Lab1_Diamonds
+scp -i ~/.ssh/id_rsa -r GCP_Cloud-Engine <username>@<EXTERNAL_IP>:/mlops-disk/Lab1_Diamonds
 ```
 
 **Steps 7–8: Set up Python and run the model** (on the VM).
